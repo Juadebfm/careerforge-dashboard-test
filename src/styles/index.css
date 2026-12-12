@@ -162,7 +162,7 @@
   .dashboard-nav-item { @apply flex items-center gap-2 font-medium; }
   .dashboard-bottom-nav .dashboard-nav-item { @apply min-h-16 flex-col justify-center gap-1 text-xs; }
   .dashboard-nav-item.current { @apply text-primary-hover; }
-  .starter-preview { @apply relative z-20 flex flex-wrap items-center justify-center gap-2 border-b border-[#E1E5FF] bg-control px-4 py-2 text-sm font-semibold text-ink; }
+  .starter-preview { @apply sticky top-0 z-20 flex min-h-[46px] flex-wrap items-center justify-center gap-2 border-b border-[#E1E5FF] bg-control px-4 py-2 text-sm font-semibold text-ink; }
   .starter-preview select { @apply rounded-md border border-line bg-white px-2 py-1 text-ink; }
 }
 
@@ -202,6 +202,7 @@
 
   .dashboard-layout { --sidebar-width: clamp(190px, 22vw, 288px); padding-left: var(--sidebar-width); }
   .dashboard-sidebar { position: fixed; inset: 0 auto 0 0; z-index: 10; width: var(--sidebar-width); display: flex; flex-direction: column; gap: 26px; padding: 24px 16px; background: white; border-right: 1px solid #eeedf7; overflow-y: auto; }
+  .starter-preview + .dashboard-layout .dashboard-sidebar { top: 46px; }
   .dashboard-sidebar > .brand { margin-inline: 8px; }
   .dashboard-sidebar .brand-mark { width: 32px; height: 32px; }
   .nav-label { margin: 0 8px 5px; font-size: 12px; font-weight: 600; text-transform: uppercase; }
@@ -218,7 +219,7 @@
   .dashboard-search .icon { width: 17px; height: 17px; }
   .desktop-account { display: flex; align-items: center; gap: 8px; font-size: 14px; line-height: 1.15; }
   .dashboard-mobile-brand, .mobile-account, .dashboard-bottom-nav { display: none; }
-  .dashboard-main { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 42px 24px; padding: 32px; }
+  .dashboard-main { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 56px 24px; padding: 32px; }
   .dashboard-welcome, .stat-grid, .learning-card, .recent-card { grid-column: 1 / -1; }
   .dashboard-welcome { min-height: 128px; align-items: flex-end; padding-bottom: 8px; }
   .dashboard-eyebrow { display: block; margin-bottom: 10px; font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: .03em; }
@@ -236,11 +237,11 @@
   .learning-description h2 { margin-bottom: 8px; }
   .learning-description p, .learning-progress-label { display: none; }
   .learning-card .preview-cta { width: min(33%, 226px); }
-  .recent-card { order: 0; padding: 32px; background: white; box-shadow: 0 1px 2px #131b2e0c; }
+  .recent-card { order: 0; padding: 40px; background: white; box-shadow: 0 1px 2px #131b2e0c; }
   .recent-card .section-heading p, .application-table-wrap { display: block; }
   .application-list { display: none; }
   .application-table { width: 100%; margin-top: 24px; border-collapse: collapse; text-align: left; font-size: 14px; }
-  .application-table th, .application-table td { padding: 14px 10px; }
+  .application-table th, .application-table td { padding: 17px 10px; }
   .application-table thead { background: var(--color-canvas); font-size: 12px; }
   .application-table th { font-weight: 500; }
   .application-table tbody th { color: var(--color-ink); }
