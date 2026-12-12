@@ -12,6 +12,6 @@ export default function VerifyCode({ changeScreen }) {
     onDigitChange={doNothing}
     onSubmit={keepPreviewOpen}
     onResend={doNothing}
-    onChangeEmail={() => changeScreen('Sign Up')}
+    onChangeEmail={() => changeScreen('/signup')}
   />
 }

@@ -162,8 +162,6 @@
   .dashboard-nav-item { @apply flex items-center gap-2 font-medium; }
   .dashboard-bottom-nav .dashboard-nav-item { @apply min-h-16 flex-col justify-center gap-1 text-xs; }
   .dashboard-nav-item.current { @apply text-primary-hover; }
-  .starter-preview { @apply sticky top-0 z-20 flex min-h-[46px] flex-wrap items-center justify-center gap-2 border-b border-[#E1E5FF] bg-control px-4 py-2 text-sm font-semibold text-ink; }
-  .starter-preview select { @apply rounded-md border border-line bg-white px-2 py-1 text-ink; }
 }
 
 @media (min-width: 900px) {
@@ -202,7 +200,6 @@
 
   .dashboard-layout { --sidebar-width: clamp(190px, 22vw, 288px); padding-left: var(--sidebar-width); }
   .dashboard-sidebar { position: fixed; inset: 0 auto 0 0; z-index: 10; width: var(--sidebar-width); display: flex; flex-direction: column; gap: 26px; padding: 24px 16px; background: white; border-right: 1px solid #eeedf7; overflow-y: auto; }
-  .starter-preview + .dashboard-layout .dashboard-sidebar { top: 46px; }
   .dashboard-sidebar > .brand { margin-inline: 8px; }
   .dashboard-sidebar .brand-mark { width: 32px; height: 32px; }
   .nav-label { margin: 0 8px 5px; font-size: 12px; font-weight: 600; text-transform: uppercase; }

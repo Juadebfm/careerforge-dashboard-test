@@ -9,6 +9,6 @@ export default function ResetPassword({ changeScreen }) {
     onTogglePassword={doNothing}
     onToggleConfirmPassword={doNothing}
     onSubmit={keepPreviewOpen}
-    onLogin={() => changeScreen('Sign In')}
+    onLogin={() => changeScreen('/login')}
   />
 }

@@ -6,6 +6,6 @@ export default function ForgotPassword({ changeScreen }) {
   return <ForgotPasswordView email=""
     onFieldChange={doNothing}
     onSubmit={keepPreviewOpen}
-    onLogin={() => changeScreen('Sign In')}
+    onLogin={() => changeScreen('/login')}
   />
 }

@@ -9,7 +9,7 @@ export default function SignIn({ changeScreen }) {
     onFieldChange={doNothing}
     onTogglePassword={doNothing}
     onSubmit={keepPreviewOpen}
-    onSignup={() => changeScreen('Sign Up')}
-    onForgotPassword={() => changeScreen('Forgot Password')}
+    onSignup={() => changeScreen('/signup')}
+    onForgotPassword={() => changeScreen('/forgot-password')}
   />
 }
